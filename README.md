@@ -7,9 +7,9 @@ Software & embedded developer and Computer Engineering student at CIT-University
 
 ### What I build with
 
-**Web & mobile:** React · Next.js · React Native · Expo · Laravel · Firebase · Tailwind CSS
-**Languages:** JavaScript / TypeScript · Python · C# / C++ · SQL
-**Hardware:** ESP32 · RFID / GPS · KiCad · Fusion 360 · 3D printing
+- **Web & mobile:** React · Next.js · React Native · Expo · Laravel · Firebase · Tailwind CSS
+- **Languages:** JavaScript / TypeScript · Python · C# / C++ · SQL
+- **Hardware:** ESP32 · RFID / GPS · KiCad · Fusion 360 · 3D printing
 
 ### Currently working on
 
