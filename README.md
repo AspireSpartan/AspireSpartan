@@ -71,12 +71,6 @@
   <img src="https://streak-stats.demolab.com?user=AspireSpartan&theme=dark&background=0D1117&border=30363D" alt="GitHub Streak" />
 </p>
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AspireSpartan&theme=darkhub&no-frame=true&margin-w=6&row=1" alt="GitHub Trophies" />
-</p>
-
 ---
 
 <p align="center"><i>ill get it done within 24hrs.</i></p>
